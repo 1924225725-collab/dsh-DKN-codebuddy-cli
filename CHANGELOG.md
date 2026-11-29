@@ -1,5 +1,12 @@
 # 更新记录 / Changelog
 
+## 1.0.5 — DSH 0.2.2-rc.5 兼容补丁
+
+- 仅调整兼容声明：`engines.dsh` 与 7 个 DSH peer 依赖新增精确 `0.2.2-rc.5`，保留全部原有版本；运行时代码未改动。
+- 版本号提升至 1.0.5；CHANGELOG 与多账号指南同步标注 rc.5。安装包归档已清除所有者名称，文件结构与 1.0.4 一致。
+- 本补丁未在桌面端人工验收。升级前请备份现有配置，安装后重启并核对运行版本为 1.0.5。
+- Metadata-only compatibility patch: add exact `0.2.2-rc.5` support to `engines.dsh` and all seven DSH peer dependencies. Runtime code unchanged. Desktop acceptance was not performed.
+
 ## 1.0.4 — DSH 0.2.2-rc.1 兼容
 
 - engines.dsh与7个DSH peer依赖增加精确0.2.2-rc.1支持，保留已有rc.2–rc.5支持。
