@@ -2,9 +2,9 @@
 
 [English](README.en.md)
 
-**1.0.4 整合版，支持 DSH 0.2.2-rc.1，并保留已支持的0.2.1候选版本。**
+**1.0.9 整合版：修复 DSH CLI 2.188.1+ 的 structured_output 失效问题（详见 [CHANGELOG](CHANGELOG.md)），支持 DSH 0.3.0-rc.1 / rc.2 / rc.3 / rc.4，并保留已支持的 0.2.1 / 0.2.2 候选版本。**
 
-[下载最新版](https://raw.githubusercontent.com/1924225725-collab/dsh-DKN-codebuddy-cli/main/releases/dsh-dkn-codebuddy-cli-1.0.4.tgz) 一个安装包、一个 CodeBuddy 侧栏入口，内部保留国内与国际两个官方 CLI 提供方。DSH 继续管理会话和业务工具。
+[下载最新版](https://raw.githubusercontent.com/JackJunbao/dsh-DKN-codebuddy-cli/main/releases/dsh-dkn-codebuddy-cli-1.0.9.tgz) 一个安装包、一个 CodeBuddy 侧栏入口，内部保留国内与国际两个官方 CLI 提供方。DSH 继续管理会话和业务工具。
 
 配置页顶部选择国内／国际，再选择连接、模型、账号、用量、问题反馈（含日志）、指南板块。页面切换不改变会话使用的提供方，模型仍须在 DSH 会话中明确选择。
 
@@ -21,9 +21,17 @@
 - 独立账号目录与模型前缀沿用旧版。默认 CLI 模式沿用官方登录存储；不同配置目录不等于完全隔离账号身份。需要独立账号时使用账号管理的隔离环境（目前仅核查 Windows 官方 npm/Node CLI 2.174.0 / 2.177.0）。真实多账号刷新和扣费归属仍待验收。
 - 登录由官方 CLI 处理；本项目不提供共享账号、转发服务器或额度转售。官方权限、网络和额度条件不会因合并改变，bug005—008不因此视为已解决。
 
+## 兼容性提示
+
+- DSH CLI 2.188.1 及以上版本必须使用 1.0.6 及以上的补丁版本；更早的插件版本在这些 CLI 上 structured_output 全部失效（症状：报「官方 CLI 未返回原生 structured_output 结果」）。
+- 上游 DSH CLI 修复拆包逻辑之前，请勿用 npm 上游包覆盖本补丁，否则会退回失效状态。
+- DSH 0.3.0-rc.1 / 0.3.0-rc.2（客户端运行 React 19）自 1.0.7 起支持；0.3.0-rc.3 自 1.0.8 起支持；0.3.0-rc.4 自 1.0.9 起支持。升级 DSH 后插件若被拒载，先核对插件版本是否覆盖当前 DSH 版本。
+
 ## 本轮验证
 
 237项自动检查通过，包含两区域既有回归和新增同进程并发、取消、鉴权失败、同名模型、图片/工具图、旧账号前缀、区域限制、配置/日志操作隔离。后台浏览器只使用合成数据验证页面，未执行真实 DSH 业务工具、真实官方模型请求或用户旧会话重放。
+
+1.0.6 另完成桌面端实测验收：DSH 0.2.2-rc.5 + CLI 2.190.0 + hy4-flash (free) 结构化输出恢复正常，调用不再报「未返回原生 structured_output 结果」（修复详情见 [CHANGELOG](CHANGELOG.md)）。
 
 区域详细指南见 [国内](docs/cn/使用与故障处理指南.md) 与 [国际](docs/intl/使用与故障处理指南.md)。普通日志按区域分别导出；分享前检查内容，不公开凭据或私人详细样本。
 

@@ -5,3 +5,8 @@ f54a5a4c7b94405fd258c106573b10c60de3cf3540b9e3f7cb795e0896186aef  dsh-codebuddy-
 590026cbb40415bd99d9468294ed0e1d6ac2db056cbffdd23ad54afac2a5daa9  dsh-dkn-codebuddy-cli-1.0.1.tgz
 2c2787a01fb295e97061b206e053afbbf48f5cf89c7acab734dc4ad1172ddeea  dsh-dkn-codebuddy-cli-1.0.3.tgz
 0b82a0919299cedfe2ff6ba48f17cf6ddb5709e8b827f8e62077d6893e18c540  dsh-dkn-codebuddy-cli-1.0.4.tgz
+05188c77cfdda5c231c5118009eb5c9282a623d3d6aba5d73c7e8cf8cafa8ac2  dsh-dkn-codebuddy-cli-1.0.5.tgz
+46200017e956f2b8dbacd07507de2b7aab5526fc9bcf394ab33a3eedad4339a1  dsh-dkn-codebuddy-cli-1.0.6.tgz
+77716724c9cc67cfa2b2be6007a40b7c527e93cc08102b70859a3a388fd8aee1  dsh-dkn-codebuddy-cli-1.0.7.tgz
+fc0fde6aa361e7c22026d2b9b717058f2337ec4fb2e15ece87030a3473c01cfe  dsh-dkn-codebuddy-cli-1.0.8.tgz
+e30e5e2c702aa99624c6851fee5e14a307ed5d5c93e9407f4dd6c17c42c1bf19  dsh-dkn-codebuddy-cli-1.0.9.tgz
