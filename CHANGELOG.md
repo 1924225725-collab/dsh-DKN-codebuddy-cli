@@ -1,5 +1,10 @@
 # 更新记录 / Changelog
 
+## 1.0.5 — DSH 0.4.0-rc.2
+
+- 声明支持 DSH 0.4.0-rc.2，保留此前支持的版本。
+- Declare compatibility with DSH 0.4.0-rc.2 and retain previously supported versions.
+
 ## 1.0.4 — DSH 0.2.2-rc.1 兼容
 
 - engines.dsh与7个DSH peer依赖增加精确0.2.2-rc.1支持，保留已有rc.2–rc.5支持。

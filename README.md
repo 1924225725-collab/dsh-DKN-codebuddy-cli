@@ -2,9 +2,9 @@
 
 [English](README.en.md)
 
-**1.0.4 整合版，支持 DSH 0.2.2-rc.1，并保留已支持的0.2.1候选版本。**
+**1.0.5 整合版，支持 DSH 0.4.0-rc.2，并保留此前已支持的候选版本。**
 
-[下载最新版](https://raw.githubusercontent.com/1924225725-collab/dsh-DKN-codebuddy-cli/main/releases/dsh-dkn-codebuddy-cli-1.0.4.tgz) 一个安装包、一个 CodeBuddy 侧栏入口，内部保留国内与国际两个官方 CLI 提供方。DSH 继续管理会话和业务工具。
+[下载安装包](https://raw.githubusercontent.com/1924225725-collab/dsh-DKN-codebuddy-cli/main/releases/dsh-dkn-codebuddy-cli-1.0.5.tgz) 一个安装包、一个 CodeBuddy 侧栏入口，内部保留国内与国际两个官方 CLI 提供方。DSH 继续管理会话和业务工具。
 
 配置页顶部选择国内／国际，再选择连接、模型、账号、用量、问题反馈（含日志）、指南板块。页面切换不改变会话使用的提供方，模型仍须在 DSH 会话中明确选择。
 

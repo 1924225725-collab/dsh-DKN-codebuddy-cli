@@ -2,9 +2,9 @@
 
 [简体中文](README.md)
 
-**Unified 1.0.4 supports DSH 0.2.2-rc.1 and previously supported 0.2.1 release candidates.**
+**Unified 1.0.5 supports DSH 0.4.0-rc.2 and the previously supported release candidates.**
 
-[Download v1.0.4](https://raw.githubusercontent.com/1924225725-collab/dsh-DKN-codebuddy-cli/main/releases/dsh-dkn-codebuddy-cli-1.0.4.tgz) One package and one CodeBuddy sidebar page contain two separate official CLI providers. DSH retains conversation and business-tool control.
+[Download the installer](https://raw.githubusercontent.com/1924225725-collab/dsh-DKN-codebuddy-cli/main/releases/dsh-dkn-codebuddy-cli-1.0.5.tgz) One package and one CodeBuddy sidebar page contain two separate official CLI providers. DSH retains conversation and business-tool control.
 
 Choose a region in settings, then Connection, Models, Accounts, Usage, Report an issue (including log tools) or Help. This changes the settings view only. Select the intended provider in each DSH conversation.
 
